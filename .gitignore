@@ -1,0 +1,47 @@
+# Unity 工程标准忽略项
+# 放到工程根目录，改名为 .gitignore
+
+# ---- Unity 生成目录（体积大且可重建，绝对不能进库）----
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+Recordings/
+
+# ---- 自动生成的工程文件 ----
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ---- IDE / 系统 ----
+.vs/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 本地诊断输出（RenderDevKit 导出在这里）----
+Captures/
+
+# ---- 构建产物 ----
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+sysinfo.txt
