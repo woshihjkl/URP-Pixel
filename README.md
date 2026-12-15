@@ -2,6 +2,8 @@
 
 Unity 中的等距像素风渲染管线演示项目。
 
+![54c7d1a27e1df25e540daaea0725e8](D:\wechat\xwechat_files\wxid_pufhd0958w0q22_38bf\temp\RWTemp\2026-12\98c73ebfb32f0ad7164285114af2cb6d\354c7d1a27e1df25e540daaea0725e80.png)
+
 ## 环境
 
 - Unity：6000.6.12f1
